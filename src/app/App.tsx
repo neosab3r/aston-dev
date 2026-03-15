@@ -1,14 +1,12 @@
-import { useState } from 'react'
-import './App.css'
+import MainLayout from '../shared/layouts/MainLayout';
+import PostList from '../widgets/PostList/PostList';
 
-function App() {
-
-
+const App = () => {
   return (
-    <>
-      
-    </>
-  )
-}
+    <MainLayout>
+      <PostList />
+    </MainLayout>
+  );
+};
 
-export default App
+export default App;
