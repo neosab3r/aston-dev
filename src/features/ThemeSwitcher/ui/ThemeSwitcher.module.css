@@ -1,0 +1,15 @@
+.switcher {
+  background: none;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 1.25rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background-color: var(--bg-secondary);
+}
+
+.switcher:hover {
+  background-color: var(--accent-color);
+  border-color: var(--accent-color);
+}
