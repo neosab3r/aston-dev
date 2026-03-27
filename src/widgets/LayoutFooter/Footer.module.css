@@ -1,0 +1,11 @@
+.footer {
+  padding: 16px 24px;
+  background-color: var(--bg-secondary);
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.text {
+  margin: 0;
+  font-size: 0.875rem;
+}

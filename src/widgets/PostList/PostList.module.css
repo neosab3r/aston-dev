@@ -1,0 +1,24 @@
+.container {
+  padding: 0 16px;
+}
+
+.heading {
+  margin: 0 0 24px;
+  color: var(--text-primary);
+}
+
+.count {
+  color: var(--text-muted);
+  font-weight: 400;
+}
+
+.loading,
+.error {
+  padding: 24px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.error {
+  color: #d32f2f;
+}

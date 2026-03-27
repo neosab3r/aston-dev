@@ -1,20 +1,14 @@
-import type { ReactNode } from 'react';
 import Header from '../../widgets/LayoutHeader/Header';
 import Footer from '../../widgets/LayoutFooter/Footer';
+import styles from './MainLayout.module.css';
+import type { PropsWithChildren } from 'react';
 
-interface MainLayoutProps {
-  children: ReactNode;
-}
 
-const MainLayout = ({ children }: MainLayoutProps) => {
+const MainLayout = ({ children }: PropsWithChildren) => {
   return (
-    <div style={{
-      display: 'flex',
-      flexDirection: 'column',
-      minHeight: '100vh',
-    }}>
+    <div className={styles.container}>
       <Header />
-      <main style={{ flex: 1, padding: '24px' }}>
+      <main className={styles.main}>
         {children}
       </main>
       <Footer />
